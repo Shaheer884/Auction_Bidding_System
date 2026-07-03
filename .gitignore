@@ -1,0 +1,62 @@
+# =========================================================================
+# Auction Bidding System Git Ignore Rules
+# =========================================================================
+
+# Database & Sensitive Configuration Files
+# We ignore config.php because it contains production database credentials.
+# Instead, keep config.example.php tracked in Git.
+config.php
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Database Dumps and Backups
+# We ignore other SQL files to prevent uploading database dumps,
+# but we explicitly keep database.sql (which contains the schema/initial tables).
+*.sql
+!database.sql
+
+# User Uploads and Media
+# Ignore files uploaded by users (avatars, product/auction images, etc.)
+uploads/
+temp/
+tmp/
+
+# Dependency Directories
+# Composer dependencies (if used now or in the future)
+/vendor/
+# Node.js dependencies (if used now or in the future)
+/node_modules/
+/dist/
+
+# Logs and databases
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+error_log
+
+# OS-specific files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+[Dd]esktop.ini
+
+# IDEs, Editors and Tooling Configurations
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+*.swo
+.project
+.classpath
+.settings/
